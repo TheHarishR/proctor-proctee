@@ -1,0 +1,4 @@
+/* If not using Tailwind's build process, replace with compiled CSS or import the generated Tailwind CSS file */
+@import './tailwind.output.css';
+
+/* Add your custom styles below */
